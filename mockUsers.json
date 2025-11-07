@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1762477405622,
+    "name": "Alejandra",
+    "email": "aleja@gmail.com",
+    "password": "12345678",
+    "role": "Student"
+  },
+  {
+    "id": 1762477662271,
+    "name": "Esteban Aldana",
+    "email": "esteban@outlook.com",
+    "password": "78945612",
+    "role": "Administrator"
+  }
+]
