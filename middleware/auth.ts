@@ -27,4 +27,9 @@ export function middleware(request: NextRequest) {
 
 export const config = {
   matcher: ["/dashboard/:path*"], // Rutas donde aplicará
-};
+}; 
+
+
+
+
+//evento
