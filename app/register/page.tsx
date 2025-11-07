@@ -136,7 +136,7 @@ export default function RegisterPage() {
               <div className="space-y-4">
                 <div>
                   <label className="block text-sm font-medium mb-2">
-                    Full Name
+                    Full name
                   </label>
                   <input
                     name="name"
@@ -150,7 +150,7 @@ export default function RegisterPage() {
 
                 <div>
                   <label className="block text-sm font-medium mb-2">
-                    Email Address
+                    Email address
                   </label>
                   <input
                     name="email"
@@ -194,7 +194,7 @@ export default function RegisterPage() {
 
                 <div>
                   <label className="block text-sm font-medium mb-2">
-                    Confirm Password
+                    Confirm password
                   </label>
                   <div className="relative">
                     <input
