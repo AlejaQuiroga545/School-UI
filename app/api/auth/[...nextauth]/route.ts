@@ -18,13 +18,13 @@ const mockUsers: User[] = [
 
 const handler = NextAuth({
   providers: [
-    // 🌐 Google Sign-In
+    // Google Sign-In
     GoogleProvider({
       clientId: process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID!,
       clientSecret: process.env.GOOGLE_CLIENT_SECRET!,
     }),
 
-    // 🔑 Email/Password Sign-In
+    // Email/Password Sign-In
     CredentialsProvider({
       name: "Credentials",
       credentials: {
@@ -44,7 +44,7 @@ const handler = NextAuth({
     }),
   ],
 
-  // 👇 Permitir crear sesión con Google o credenciales
+  // Permitir crear sesión con Google o credenciales
   callbacks: {
     async signIn({ user, account }) {
       // Si viene de Google y no está en mockUsers, lo añadimos

@@ -13,7 +13,7 @@ export function middleware(request: NextRequest) {
     return NextResponse.next();
   }
 
-  // Aquí podrías validar sesión, token, o cookie
+  // Validar sesión, token, o cookie
   const token = request.cookies.get("auth_token")?.value;
 
   if (!token) {
@@ -27,4 +27,9 @@ export function middleware(request: NextRequest) {
 
 export const config = {
   matcher: ["/dashboard/:path*"], // Rutas donde aplicará
-};
+}; 
+
+
+
+
+//evento

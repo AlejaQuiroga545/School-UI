@@ -12,14 +12,14 @@
     "test:cov": "jest --coverage"
   },
   "dependencies": {
-    "@auth/core": "^0.34.3",
+    "@auth/core": "^0.41.1",
     "@headlessui/react": "^2.2.9",
     "@heroicons/react": "^2.2.0",
     "axios": "^1.13.2",
     "framer-motion": "^12.23.24",
     "mongoose": "^8.19.3",
     "next": "16.0.1",
-    "next-auth": "^4.24.13",
+    "next-auth": "^4.24.7",
     "react": "19.2.0",
     "react-dom": "19.2.0",
     "react-toastify": "^11.0.5",

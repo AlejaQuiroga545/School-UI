@@ -24,7 +24,7 @@ export default function LoginPage() {
     password: "",
   });
 
-  // ✅ Renderiza el botón oficial de Google
+  // Renderiza el botón oficial de Google
   useEffect(() => {
     if (window.google) {
       renderGoogleButton();
@@ -107,7 +107,7 @@ export default function LoginPage() {
         <form onSubmit={handleSubmit} className="space-y-6">
           <div>
             <label className="block text-sm mb-2 font-medium">
-              Email Address
+              Email address
             </label>
             <input
               name="email"
@@ -162,7 +162,7 @@ export default function LoginPage() {
           <div className="flex-1 h-px bg-gray-300"></div>
         </div>
 
-        {/* ✅ Botón oficial de Google */}
+        {/* Botón oficial de Google */}
         <div id="googleSignInDiv" className="flex justify-center mb-6"></div>
 
         <p className="text-center text-sm mt-4 text-gray-500">
