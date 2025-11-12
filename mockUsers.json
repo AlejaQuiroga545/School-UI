@@ -12,5 +12,26 @@
     "email": "esteban@outlook.com",
     "password": "78945612",
     "role": "Administrator"
+  },
+  {
+    "id": 1762482680988,
+    "name": "Esteban",
+    "email": "estebanal@outlook.com",
+    "password": "123456789",
+    "role": "Administrator"
+  },
+  {
+    "id": 1762517700042,
+    "name": "Kari",
+    "email": "kari@gmail.com",
+    "password": "12345678",
+    "role": "Student"
+  },
+  {
+    "id": 1762534891748,
+    "name": "Daniel",
+    "email": "daniel@gmail.com",
+    "password": "12345678",
+    "role": "Administrator"
   }
 ]

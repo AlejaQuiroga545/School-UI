@@ -25,7 +25,6 @@ export function middleware(request: NextRequest) {
   return NextResponse.next();
 }
 
-// 👇 Importante para Next 16
 export const config = {
   matcher: ["/dashboard/:path*"], // Rutas donde aplicará
 };
