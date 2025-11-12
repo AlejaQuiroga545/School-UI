@@ -4,7 +4,6 @@ import LoginForm from "@/components/LoginForm";
 describe("Integration Test: <LoginForm />", () => {
 
   it("debería renderizar el formulario de login correctamente", () => {
-    // 👉 Aquí montas el componente dentro del render
     render(<LoginForm />);
 
     // Ahora puedes buscar sus elementos
