@@ -33,5 +33,12 @@
     "email": "daniel@gmail.com",
     "password": "12345678",
     "role": "Administrator"
+  },
+  {
+    "id": 1763041691220,
+    "name": "Ema",
+    "email": "ema@gmail.com",
+    "password": "12345678",
+    "role": "Student"
   }
 ]
